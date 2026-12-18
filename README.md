@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Agentic AI for LPU University Scheduling Conflict Detection & Resolution
 
 A production-quality platform for **Lovely Professional University (LPU)** that detects timetable conflicts deterministically, explains them with an agentic AI layer, generates and validates candidate resolutions, and applies changes only after **human approval**.
@@ -330,3 +331,6 @@ RUN_INTEGRATION=1 .venv/bin/python -m pytest tests/test_live_integration.py  # l
 ## License
 
 MIT — see [`LICENSE`](LICENSE). All data is fictional sample data for demonstration purposes.
+=======
+# University-Scheduling-Conflict-Detection-Resolution
+>>>>>>> faebc1a65a66e5e9c8636fcbfc78ea102b053c48
